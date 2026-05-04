@@ -1,0 +1,205 @@
+/* Import Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Young+Serif:wght@400&family=Outfit:wght@400;600;700&display=swap");
+
+/* CSS Variables - Colors & Typography from Style Guide */
+:root {
+  /* Colors */
+  --white: hsl(0, 0%, 100%);
+
+  --stone-100: hsl(30, 54%, 90%);
+  --stone-150: hsl(30, 18%, 87%);
+  --stone-600: hsl(30, 10%, 34%);
+  --stone-900: hsl(24, 5%, 18%);
+
+  --brown-800: hsl(14, 45%, 36%);
+
+  --rose-800: hsl(332, 51%, 32%);
+  --rose-50: hsl(330, 100%, 98%);
+
+  /* Typography */
+  --font-serif: "Young Serif", serif;
+  --font-sans: "Outfit", sans-serif;
+
+  --font-weight-normal: 400;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+}
+
+/* CSS Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 100%;
+}
+
+body {
+  font-size: 1rem;
+  font-family: var(--font-sans);
+  line-height: 1.5;
+  color: var(--stone-600);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background-color: var(--stone-100);
+}
+
+main {
+  align-self: center;
+  padding: 1.5rem;
+  background-color: var(--white);
+  max-width: 40rem;
+  margin-top: 4rem;
+  border-radius: 1rem;
+}
+
+header img {
+  display: block;
+  max-width: 100%;
+  border-radius: 0.5rem;
+}
+
+article h1 {
+  font-family: var(--font-serif);
+  color: var(--stone-900);
+  font-size: 2.25rem;
+  font-weight: var(--font-weight-normal);
+  margin: 1rem 0;
+}
+
+article p {
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.preparation {
+  background-color: var(--rose-50);
+  padding: 1.5rem;
+  border-radius: 0.75rem;
+}
+
+.preparation h2 {
+  font-family: var(--font-sans);
+  color: var(--rose-800);
+  font-size: 1.25rem;
+  font-weight: var(--font-weight-bold);
+  margin-top: 0;
+  margin-bottom: 1rem;
+}
+
+.preparation ul,
+.ingredients ul,
+.instructions ol {
+  font-family: var(--font-sans);
+  padding: 0 1.5rem;
+}
+
+.preparation ul li,
+.ingredients ul li,
+.instructions ol li {
+  padding-left: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.preparation ul li:last-child,
+.ingredients ul li:last-child,
+.instructions ol li:last-child {
+  margin-bottom: 0;
+}
+
+.ingredients h2,
+.instructions h2,
+.nutrition h2 {
+  font-family: var(--font-serif);
+  color: var(--brown-800);
+  margin: 1rem 0;
+  font-weight: var(--font-weight-normal);
+}
+
+.instructions ol li::marker {
+  font-weight: var(--font-weight-bold);
+  color: var(--brown-800);
+}
+
+hr {
+  margin-top: 2rem;
+  opacity: 0.2;
+}
+
+strong {
+  color: var(--stone-600);
+}
+
+.nutrition-table {
+  font-family: var(--font-sans);
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition-table th {
+  text-align: left;
+  font-weight: var(--font-weight-normal);
+  text-indent: 2rem;
+  width: 50%;
+}
+
+.nutrition-table tr {
+  border-bottom: 1px solid var(--stone-150);
+  font-weight: var(--font-weight-bold);
+}
+
+.nutrition-table tr:last-child {
+  border-bottom: none;
+}
+
+.nutrition-table th,
+.nutrition-table td {
+  padding: 0.75rem 0;
+}
+
+.nutrition-table td {
+  width: 50%;
+  color: var(--brown-800);
+}
+
+.attribution {
+  font-size: 0.6875rem;
+  font-family: var(--font-sans);
+  text-align: center;
+  margin-top: auto;
+  padding-top: 4rem;
+  padding-bottom: 1rem;
+}
+.attribution a {
+  color: hsl(228, 45%, 44%);
+}
+
+/* Media query (425px) */
+@media (width <= 26.5625rem) {
+  main {
+    margin-top: 0;
+    padding: 0;
+    border-radius: 0;
+  }
+
+  header img {
+    border-radius: 0;
+    margin-left: -2rem;
+    margin-right: -2rem;
+    margin-bottom: 2rem;
+    width: calc(100% + 4rem);
+    max-width: none;
+  }
+
+  article {
+    padding: 0 2rem 2rem 2rem;
+  }
+
+  .attribution {
+    display: none;
+  }
+}
